@@ -103,7 +103,7 @@ Spark. 0: Gain 1 energy and add a Void to your draw pile. Draw a card. Ethereal.
 
 **Starting Deck: 10**  
 *Attacks: 5*  
-Strike. Just like any other strike. 4 copies.
+Strike. Just like any other strike. 4 copies.  
 Shocking Grasp. Spell. 1: Deal 8(10) damage, or 14(18) damage if you played an Arte this turn.
 
 *Skills: 5*  
