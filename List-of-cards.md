@@ -3,6 +3,7 @@
 -Closing Barrage. X: Deal 3(4) times the total of Spells and Artes played this turn X times.  
 -Disintegrate. Spell. 3: Deal 30(40) damage. Ignores Block.  
 -Spellstrike. Arte. 1: Deal 8(11) damage. Search your draw pile for an Attack Spell and play it. Exhaust.  
+
 *Skills: 9*  
 -Doublecast. 1: Your next( two) Spells this turn are played twice.  
 -Greater Invisibility. Spell. 2: Gain 1 intangible. if you did not play two(a) technique this turn, exhaust. Ethereal.  
@@ -13,6 +14,7 @@
 -ObscuringMist. Spell. 2: gain 15 block, and apply 1(2) artifact if you played an Arte this turn.  
 -PreparedCaster. 1: (innate.) Search your draw pile for a Spell and add it to your hand. Exhaust.  
 -SpellRecall. 0: Return a Spell from your discard pile to your hand. Exhaust. (don't exhaust)  
+
 *Powers: 6*  
 -Discipline. 3(2). Begin each round with your Spell and Arte counters at 1.  
 -Gemini Form. 3. At the end of this combat, gain gold (and HP) equal to your current turn's total number of Spells and Artes played.  
@@ -20,6 +22,7 @@
 -Momentum. 3(2). Spells and Artes deal 1 more damage and gain 1 more block for each card you've played of the other type this turn.  
 -Mystical Shield. 2. At the start of your turn, block is reduced(set) to 10 instead of 0.  
 -Spontaneous Caster. 1. Spells now exhaust when played and add a random Spell to your discard pile.  
+
 
 **Uncommons: 35**  
 *Attacks: 12*  
@@ -35,6 +38,7 @@
 -Mirror Strike. Arte. 1: deal 6(8) damage, then deal another 6(8) damage for every 2 spells you played this turn.  
 -Spell Combat. X: Deal 6(9) damage X times if you played a spell this turn, and gain 5(8) block X times if you played an Arte this turn.  
 -Vorpal Thrust. Arte. 2: Deal 12(15) damage, or 24(30) damage if you played two Spells this turn.  
+
 *Skills: 17*  
 -Blade Master. 1: return up to two(three) Artes from your discard pile to your hand.  
 -Charged Parry. Arte. 1: gain 6 block, then add a random (upgraded) cantrip to your hand.  
@@ -53,6 +57,7 @@
 -Punishing Armor. Spell. 1: Gain 6 Block, then gain 2(4) thorns if you played an Arte this turn. Exhaust.  
 -Stoneskin. Spell. 0: Gain 2 block, then gain 2 block for the next 3(4) turns.  
 -Style Change. 1(0): Add a random Arte to your hand. It costs 0 this turn.  
+
 *Powers: 6*  
 -Arcane Accuracy. 1: (innate) whenever you play a Spell, gain 1 strength for the turn.  
 -Combo Caster. 2: At the start of each turn, add a random Cantrip to your hand.  
@@ -60,6 +65,7 @@
 -Ebb And Flow. 1: (innate) At the start of each turn, draw 1 card, then discard 2 cards if you aren't holding both a Spell and an Arte.  
 -Mighty Magic. 1: (innate) Whenever you play an Arte, gain 1 Dexterity for the turn.  
 -Rapid Caster. 1: (innate) The first Cantrip you play each turn is played Twice.  
+
 
 **Commons: 18**  
 *Attacks: 11*  
@@ -74,6 +80,7 @@ Probe. (Arte.) 0: Deal 5 damage.
 Riposte. Arte. 1: Deal 8 damage. If the target intends to attack, apply 1(2) weak and vulnerable.  
 Sideswipe. Arte. 0: Deal 3(5) damage. If you played a Spell this turn, apply 1(2) weak.  
 Snowball. Spell. 1: Deal 9(13) damage.  
+
 *Skills: 7*  
 Alacrity. Spell. 1: Gain 6(9) block. If you played an Arte this turn, gain 1 energy next turn.  
 Diversion. Spell. 0: Apply 1(2) vulnerable, and 1(2) weak if you played an Arte this turn.  
@@ -83,10 +90,12 @@ Shield. Spell. 1: Gain 4(6) block this turn and next turn.
 Sudden Clarity. Arte. 1: Gain 5 block and draw 1(2) cards.  
 Tome Of Spells. 1: add 2(3) random cantrips to your hand. Exhaust.  
 
+
 **Special Cantrips: 5**  
 *Attacks: 2*  
 Acid Splash. 0: Deal 3(4) damage. Draw a card.  
 Ray of Frost. 0: Deal 2(3) damage, gain 1(2) block. Draw a card.  
+
 *Skills: 3*  
 Prestidigitation. 0: Gain 2 block. Draw a card.  
 Read Magic. 0: Draw 2(3) cards and discard 1(2) cards. Exhaust.  
