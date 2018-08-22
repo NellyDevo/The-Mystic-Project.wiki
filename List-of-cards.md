@@ -100,3 +100,12 @@ Ray of Frost. 0: Deal 2(3) damage, gain 1(2) block. Draw a card.
 Prestidigitation. 0: Gain 2 block. Draw a card.  
 Read Magic. 0: Draw 2(3) cards and discard 1(2) cards. Exhaust.  
 Spark. 0: Gain 1 energy and add a Void to your draw pile. Draw a card. Ethereal. Exhaust.  
+
+**Starting Deck: 10**  
+*Attacks: 5*  
+Strike. Just like any other strike. 4 copies.
+Shocking Grasp. Spell. 1: Deal 8(10) damage, or 14(18) damage if you played an Arte this turn.
+
+*Skills: 5*  
+Defend. Just like any other defend. 4 copies.  
+Arcane Dodge. Arte. 1: Gain 5 block, then gain another 4(7) block if you played a Spell this turn.
